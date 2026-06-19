@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Rêve d'Alexia</title>
+  <meta name="description" content="Association Le Rêve d'Alexia – Aide aux personnes handicapées moteurs">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="presse">
+
+  <!-- Barre admin (masquée par défaut) -->
+  <div id="admin-bar">
+    <div class="admin-bar-left">
+      <span class="admin-badge">Édition</span>
+      <span>Mode administrateur actif</span>
+    </div>
+    <div class="admin-bar-right">
+      <button class="admin-btn admin-btn-save" id="admin-save">💾 Sauvegarder</button>
+      <button class="admin-btn admin-btn-export" id="admin-export">📦 Exporter content.js</button>
+      <button class="admin-btn" id="admin-reset" style="background:#7C3AED;color:#fff">🔄 Réinitialiser</button>
+      <button class="admin-btn admin-btn-quit" id="admin-quit">✖ Quitter</button>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">
+        <div class="logo-icon">💜</div>
+        <span>Le Rêve d'<span>Alexia</span></span>
+      </a>
+      <nav id="main-nav" aria-label="Navigation principale"></nav>
+      <button class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav id="mobile-nav" aria-label="Navigation mobile"></nav>
+  </header>
+
+  <!-- Contenu (rendu par JS) -->
+  <main id="page-content"></main>
+
+  <!-- Pied de page (rendu par JS) -->
+  <footer id="site-footer"></footer>
+
+  <!-- Bouton flottant admin -->
+  <button id="admin-toggle" title="Mode édition">🔒</button>
+
+  <!-- Modal édition (injecté par JS) -->
+  <div id="modal-overlay"></div>
+
+  <!-- Notification -->
+  <div id="toast"></div>
+
+  <script src="content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
